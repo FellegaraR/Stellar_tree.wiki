@@ -6,7 +6,7 @@ The same list can be obtained from the command line running the following comman
 
 ./stellar_suite
 ```
-##USAGE:##
+## USAGE 
     ./stellar_suite -v [kv] -q [application] -s -c -cp -cache [cache_value] -i [mesh_file] -debug -debugtime
 
     -v [kv]
@@ -101,14 +101,14 @@ The same list can be obtained from the command line running the following comman
     -debugtime
           enables the debugging timing mode.
 
-  ###EXAMPLE[1]###
+  ### EXAMPLE[1]
 
           ./stellar_suite -v 20 -q adjGP -s -i mesh.ts
           read the input file 'mesh.ts, containing a tetrahedral mesh. Then, it builds/load a stellar hierar
           chy (based on the octree subdivision) with kv = 20. After it computes the index statistics (-s) an
           d, finally, it extract the IA/IA* data structure following a global-parallel approach.
 
-  ###EXAMPLE[2]###
+  ### EXAMPLE[2]
 
           ./stellar_suite -v 50 -q vt -i mesh.tri
           read the input file 'mesh.tri, containing a triangle mesh. Then, it builds/load a stellar hierarch
